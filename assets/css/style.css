@@ -1,0 +1,54 @@
+:root {
+  --ink: #222;
+  --navy: #2d3b45;
+  --tan: #7a6a55;
+  --soft: #b4a58c;
+  --paper: #fdfbf7;
+}
+* { box-sizing: border-box; }
+html { font-size: 19px; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "Crimson Text", Georgia, serif; line-height: 1.6;
+}
+a { color: var(--navy); }
+main { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem 2rem; }
+
+.site-header { text-align: center; padding: 3rem 1.25rem 2rem; border-bottom: 1px solid #e8e0d2; margin-bottom: 2.5rem; background: #f6f2ea; }
+.site-title { font-size: 2.4rem; color: var(--navy); text-decoration: none; letter-spacing: .02em; }
+.site-tagline { font-style: italic; color: #666; font-size: 1.1rem; }
+.site-header nav { margin-top: 1.2rem; font-family: Inter, sans-serif; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; }
+.site-header nav a { color: var(--tan); text-decoration: none; margin: 0 .8rem; }
+.site-header nav a:hover { color: var(--navy); }
+
+.date { font-family: Inter, sans-serif; font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tan); }
+.post h1, .post h2 { font-weight: 600; color: var(--navy); line-height: 1.15; margin: .2rem 0 1rem; }
+.post h1 { font-size: 2.1rem; }
+.post h2 { font-size: 1.7rem; }
+.post h2 a { text-decoration: none; color: inherit; }
+.quote { font-style: italic; color: #555; margin: 0 1.5rem 1.2rem; }
+.content img { display: block; max-width: 100%; height: auto; margin: 1.2rem auto; border-radius: 2px; }
+.content p { margin: 0 0 1rem; }
+.content blockquote { margin: 1rem 1.5rem; font-style: italic; color: #555; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: 1.2rem 0; }
+.photos img { margin: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.orn { text-align: center; color: var(--soft); font-size: 1.4rem; margin: 2.5rem 0; }
+.post-nav { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e8e0d2; font-size: .95rem; }
+.post-nav a { text-decoration: none; }
+.more { text-align: center; }
+
+.welcome { text-align: center; padding: 3rem 0; color: #666; }
+.archive h1, .page h1 { font-weight: normal; color: var(--navy); text-align: center; }
+.archive .year { font-family: Inter, sans-serif; font-size: .75rem; letter-spacing: .25em; color: var(--tan); margin-top: 2rem; font-weight: 500; }
+.archive ul { list-style: none; padding: 0; }
+.archive li { padding: .2rem 0; }
+.archive .d { display: inline-block; width: 4.5rem; color: #888; font-size: .9rem; }
+
+.site-footer { text-align: center; color: #999; font-size: .85rem; padding-bottom: 2rem; }
+.site-footer .orn { margin: 1rem 0; }
+
+@media (max-width: 600px) {
+  html { font-size: 17px; }
+  .site-title { font-size: 1.9rem; }
+}

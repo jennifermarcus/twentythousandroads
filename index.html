@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% if site.posts.size == 0 %}
+<section class="welcome">
+  <p>New posts are on their way.</p>
+</section>
+{% else %}
+  {% for post in site.posts limit: 10 %}
+  <article class="post preview">
+    <div class="date">{{ post.date | date: '%A, %B %-d, %Y' }}</div>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {% if post.quote %}<p class="quote">{{ post.quote }}</p>{% endif %}
+    <div class="content">{{ post.content }}</div>
+  </article>
+  {% unless forloop.last %}<div class="orn">❦</div>{% endunless %}
+  {% endfor %}
+  {% if site.posts.size > 10 %}
+  <p class="more"><a href="{{ '/archive/' | relative_url }}">Older posts →</a></p>
+  {% endif %}
+{% endif %}

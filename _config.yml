@@ -1,2 +1,21 @@
-title: Twenty thousand roads
+title: Twenty Thousand Roads
+tagline: The Marcus Family
 description: more love
+author: Jennifer Marcus
+
+# Repository is published as a GitHub Pages "project site"
+baseurl: "/twentythousandroads"
+url: ""
+
+permalink: /:year/:month/:day/:title/
+timezone: America/Chicago
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - HOW-TO-WRITE-A-POST.md
+  - post-template.md
