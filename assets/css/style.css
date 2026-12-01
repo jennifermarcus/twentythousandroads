@@ -52,3 +52,7 @@ main { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem 2rem; }
   html { font-size: 17px; }
   .site-title { font-size: 1.9rem; }
 }
+
+/* Opening poem: keeps the poem's own line breaks */
+.poem { white-space: pre-line; font-style: italic; color: #555; margin: 0 1.5rem; line-height: 1.5; }
+.poem-credit { margin: .4rem 1.5rem 2rem; color: #777; font-size: .95rem; }
