@@ -21,7 +21,7 @@ There was a sabbatical in London in 2017; a new house in 2018.  Rocky beginnings
 
 It has been spent with family and friends, doing our best to maintain relationships while everything changes: we change, our families change, the world changes, we grieve, we celebrate, all in ways that are unexpected and impossible to predict. In short, the time has gone to life.
 
-It has gone, in no small part, to trying to let go the whole time.  To making every effort I could to let them know how deeply they are loved and seen; even when a teenager mostly *acts* like they don’t want to be seen.  To loving who they love.  And also to holding on to grudges for anyone who crossed them while hoping they know it is best for everyone to let it go.
+It has gone, in no small part, to trying to let go the whole time.  To making every effort I could to let them know how deeply they are loved and seen; even when a teenager mostly *acts* like they don’t want to be seen.  To loving their people.  And also to holding on to grudges for anyone who crossed them while hoping they know it is best for everyone to let it go.
 
 Life looks nothing like it did 11 years ago.  In many ways it is better than we could have imagined.  In some ways it is harder than we could have anticipated.  As is the case with life.  A lesson I have come back to over and over and over again is that there is no way to guarantee what's coming in the next moment, or day or year. And this is just as true with all of the good, all of the choices between many wonderful things, as it is with heartache and loss and sadness.
 
