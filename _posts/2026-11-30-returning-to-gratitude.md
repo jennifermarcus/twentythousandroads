@@ -3,9 +3,7 @@ title: "Returning to gratitude"
 date: 2026-11-30 20:00:00 -0600
 ---
 
-<div class="poem">
-<!-- PASTE MARY OLIVER'S "PRAYING" ON THE BLANK LINE BELOW. Keep each line of the poem on its own line. -->
-It doesn’t have to be
+<div class="poem">It doesn’t have to be
 the blue iris, it could be
 weeds in a vacant lot, or a few
 small stones; just
@@ -14,8 +12,7 @@ a few words together and don’t try
 to make them elaborate, this isn’t
 a contest but the doorway
 into thanks, and a silence in which
-another voice may speak.
-</div>
+another voice may speak.</div>
 <p class="poem-credit">~Mary Oliver, "Praying," from <em>Thirst</em> (2006)</p>
 
 Where has the time gone? I last wrote in October of 2015, a little more than 11 years ago. The time has gone to parenting elementary school aged kids, to middle school, through high school, college and even one of them out of college; all of that time loving those gems as they grow into their independence and standing in awe of them as they choose their paths.  It has gone to evolving careers - Dan building and selling a company, then, in a way, buying it back and now building another company; me diving into a world of satellites and visionaries, learning and expanding, and then retracting with a strategic pause before the kids left home for college.
