@@ -5,7 +5,16 @@ date: 2026-11-30 20:00:00 -0600
 
 <div class="poem">
 <!-- PASTE MARY OLIVER'S "PRAYING" ON THE BLANK LINE BELOW. Keep each line of the poem on its own line. -->
-
+It doesn’t have to be
+the blue iris, it could be
+weeds in a vacant lot, or a few
+small stones; just
+pay attention, then patch
+a few words together and don’t try
+to make them elaborate, this isn’t
+a contest but the doorway
+into thanks, and a silence in which
+another voice may speak.
 </div>
 <p class="poem-credit">~Mary Oliver, "Praying," from <em>Thirst</em> (2006)</p>
 
